@@ -7,11 +7,6 @@ hashes what Meta expects to be hashed, and posts it.
 Built by [Wascer](https://wascer.com) for the server containers we host, and free
 for anyone to use.
 
-> **Status: not published yet.** The tag builds and sends a real payload, and
-> the suite in `test/` covers it. What is still missing is a run against a live
-> dataset in Events Manager, and the `___TESTS___` block that Tag Manager runs
-> on its own.
-
 ## What the template does
 
 1. Builds a Conversions API payload from the event that reaches your server container.
