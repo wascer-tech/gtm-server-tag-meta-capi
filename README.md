@@ -54,7 +54,7 @@ tags does not change your numbers on its own:
   the browser still sends the untrimmed string is what breaks a pair that used
   to deduplicate fine.
 - **Remember user data between events** starts on, and reads and writes the same
-  `_gtmeec` cookie that Meta's own template and the Stape tag use. A container
+  `_gtmeec` cookie that Meta's own template uses. A container
   that already had event enhancement keeps it, with the stored identifiers
   intact.
 

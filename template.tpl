@@ -447,7 +447,7 @@ ___TEMPLATE_PARAMETERS___
         "checkboxText": "Remember user data between events",
         "simpleValueType": true,
         "defaultValue": true,
-        "help": "Keeps the hashed identifiers in a first party cookie named _gtmeec, and reuses them on later events that carry no user data. A page view after checkout still gets matched. Same cookie that Meta's own template and the Stape tag read and write, so turning it on does not fight what is already there."
+        "help": "Keeps the hashed identifiers in a first party cookie named _gtmeec, and reuses them on later events that carry no user data. A page view after checkout still gets matched. Same cookie that Meta's own template reads and writes, so turning it on does not fight what is already there."
       }
     ]
   },
