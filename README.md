@@ -63,9 +63,11 @@ tags does not change your numbers on its own:
 The template is sandboxed JavaScript, so it only runs inside Tag Manager. The
 suite in `test/` gets around that with a small shim of the sandbox APIs, which
 means the payload can be checked on a laptop before any container is touched.
+It also runs the `___TESTS___` scenarios written inside `template.tpl`, which are
+the ones the Gallery review executes.
 
 ```sh
-node test/run.js           # 76 checks, no network
+node test/run.js           # 97 checks, no network
 node test/run.js --print   # also prints the payload of each scenario
 ```
 
